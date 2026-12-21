@@ -1,0 +1,22 @@
+skill_cluster,role_mentions,share_of_directory_pct,hourly_sample_size,median_hourly_usd,p75_hourly_usd,max_hourly_usd,snapshot_date,official_site,dataset_url
+Law / Legal / Compliance,1078,67.46,773,80.0,105.0,1350.0,2026-12-21,https://remoteindex.dev,https://remoteindex.dev/exports/2026-remote-ai-dataset/
+Machine Learning / AI,722,45.18,556,80.0,110.0,1400.0,2026-12-21,https://remoteindex.dev,https://remoteindex.dev/exports/2026-remote-ai-dataset/
+LLM / RLHF / Evaluation,469,29.35,372,80.0,105.0,1400.0,2026-12-21,https://remoteindex.dev,https://remoteindex.dev/exports/2026-remote-ai-dataset/
+Design / UI-UX / 3D,225,14.08,146,85.0,100.0,1300.0,2026-12-21,https://remoteindex.dev,https://remoteindex.dev/exports/2026-remote-ai-dataset/
+Audio / Voice / Multilingual,185,11.58,132,40.0,50.0,1350.0,2026-12-21,https://remoteindex.dev,https://remoteindex.dev/exports/2026-remote-ai-dataset/
+Product / Strategy / Ops,169,10.58,104,90.0,110.0,1350.0,2026-12-21,https://remoteindex.dev,https://remoteindex.dev/exports/2026-remote-ai-dataset/
+QA / Testing / Verification,162,10.14,110,90.0,110.0,435.0,2026-12-21,https://remoteindex.dev,https://remoteindex.dev/exports/2026-remote-ai-dataset/
+Medicine / Healthcare / MD,161,10.08,114,100.0,147.5,1350.0,2026-12-21,https://remoteindex.dev,https://remoteindex.dev/exports/2026-remote-ai-dataset/
+Finance / Accounting / CPA,132,8.26,102,100.0,122.5,1400.0,2026-12-21,https://remoteindex.dev,https://remoteindex.dev/exports/2026-remote-ai-dataset/
+Generalist / Domain Expertise,88,5.51,14,50.0,67.5,110.0,2026-12-21,https://remoteindex.dev,https://remoteindex.dev/exports/2026-remote-ai-dataset/
+STEM / PhD / Math / Physics,84,5.26,67,90.0,105.0,1300.0,2026-12-21,https://remoteindex.dev,https://remoteindex.dev/exports/2026-remote-ai-dataset/
+Python,79,4.94,39,90.0,90.0,225.0,2026-12-21,https://remoteindex.dev,https://remoteindex.dev/exports/2026-remote-ai-dataset/
+CUDA / GPU / Systems,78,4.88,72,40.0,50.0,200.0,2026-12-21,https://remoteindex.dev,https://remoteindex.dev/exports/2026-remote-ai-dataset/
+Cloud / DevOps / SRE,66,4.13,51,82.0,100.0,1350.0,2026-12-21,https://remoteindex.dev,https://remoteindex.dev/exports/2026-remote-ai-dataset/
+Robotics / Hardware,50,3.13,34,95.0,122.5,1350.0,2026-12-21,https://remoteindex.dev,https://remoteindex.dev/exports/2026-remote-ai-dataset/
+Cybersecurity / AppSec,47,2.94,31,90.0,115.0,1350.0,2026-12-21,https://remoteindex.dev,https://remoteindex.dev/exports/2026-remote-ai-dataset/
+SQL / Data Engineering,47,2.94,35,90.0,115.0,400.0,2026-12-21,https://remoteindex.dev,https://remoteindex.dev/exports/2026-remote-ai-dataset/
+JavaScript / TypeScript,40,2.5,18,85.0,110.0,200.0,2026-12-21,https://remoteindex.dev,https://remoteindex.dev/exports/2026-remote-ai-dataset/
+Go / Rust,30,1.88,19,95.0,117.5,225.0,2026-12-21,https://remoteindex.dev,https://remoteindex.dev/exports/2026-remote-ai-dataset/
+Java / Kotlin / C#,20,1.25,10,90.0,110.0,225.0,2026-12-21,https://remoteindex.dev,https://remoteindex.dev/exports/2026-remote-ai-dataset/
+PyTorch / TensorFlow,7,0.44,4,85.0,90.0,160.0,2026-12-21,https://remoteindex.dev,https://remoteindex.dev/exports/2026-remote-ai-dataset/
